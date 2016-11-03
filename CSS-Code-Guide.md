@@ -4,6 +4,7 @@
 
 # Table of contents
 - [Syntax](#syntax)
+- [Organization](#organization)
 - [Editor Preferences](#editor-preferences)
 - [CSS Validity](#css-validity)
 - [Declaration Order](#declaration-order)
@@ -13,7 +14,6 @@
 - [Comments](#comments)
 - [Selectors](#selectors)
 - [ID and Class Naming](#id-and-class-naming)
-- [Organization](#organization)
 
 ------------------------
 
@@ -24,7 +24,7 @@
 
 ------------------------
 
-# Syntax
+# Syntax [top](#table-of-contents)
 - Use soft tabs with two spaces
 - Include one space before the opening brace of declaration blocks for legibility.
 - Place closing braces of declaration blocks on a new line.
@@ -60,18 +60,45 @@
 }
 ```
 
-# Editor Preferences
+# Organization [top](#table-of-contents)
+- Organize sections of code by component.
+- Develop a consistent commenting hierarchy.
+- Use consistent white space to your advantage when separating sections of code for scanning larger documents.
+- When using multiple CSS files, break them down by component instead of page. Pages can be rearranged and components moved.
+
+```CSS
+/*
+ * Component section heading
+ */
+
+.element { ... }
+
+
+/*
+ * Component section heading
+ *
+ * Sometimes you need to include optional context for the entire component.
+ * Do that up here if it's important enough.
+ */
+
+.element { ... }
+
+/* Contextual sub-component or modifier */
+.element-heading { ... }
+```
+
+# Editor Preferences [top](#table-of-contents)
 - Use soft-tabes set to two spaces.
 - Trim trailing white space on save.
 - Set encoding to UTF-8.
 - Add new line at end of files.
 
-# CSS Validity
+# CSS Validity [top](#table-of-contents)
 Unless dealing with CSS validator bugs or requiring proprietary syntax, use valid CSS code.
 Use tools such as the [W3C CSS validator](https://jigsaw.w3.org/css-validator/) to test.
 Using valid CSS is a measurable baseline quality attribute that allows to spot CSS code that may not have any effect and can be removed, and that ensures proper CSS usage.
 
-# Declaration Order
+# Declaration Order [top](#table-of-contents)
 Related property should be grouped together following the order:
 1. Positioning
 2. Box model
@@ -116,7 +143,7 @@ Everything else takes place inside the component or without impacting the previo
 }
 ```
 
-# Media Query Placement
+# Media Query Placement [top](#table-of-contents)
 Place media queries as close to their relevant rule sets whenever possible.
 
 Don't bundle them all in a separate stylesheet or at the end of the document.
@@ -133,7 +160,7 @@ Don't bundle them all in a separate stylesheet or at the end of the document.
 }
 ```
 
-# Single Declarations
+# Single Declarations [top](#table-of-contents)
 In instances where a rule set includes only one declaration, consider removing line breaks for readability and faster editing.
 
 Any rule set with multiple declarations should be split to separate lines.
@@ -159,7 +186,7 @@ The key factor here is error detection. With a single declaration, there's no mi
 .icon-account   { background-position: 0 -40px; }
 ```
 
-# Shorthand Notation
+# Shorthand Notation [top](#table-of-contents)
 Use shorthand properties where possible. Common shorthand properties include:
 - padding
 - margin
@@ -191,7 +218,7 @@ Using shorthand properties is useful for code efficiency and understandability.
 }
 ```
 
-# Comments
+# Comments [top](#table-of-contents)
 Code is written and maintained by people. Ensure the code is descriptive, well commented, and approachable by others.
 
 Do not simply reiterate a component or class name.
@@ -212,7 +239,7 @@ Be sure to write in complete sentences for larger comments and succinct phrases 
 }
 ```
 
-# Selectors
+# Selectors [top](#table-of-contents)
 - Use classes over generic element tag for optimum rendering performance.
 - Scope classes to the closest parent **only** when necessary (when not using prefixed classes).
 
@@ -240,7 +267,7 @@ div.error {}
 .error {}
 ```
 
-# ID and Class Naming
+# ID and Class Naming [top](#table-of-contents)
 - Keep classes lowercase and use dashes as they are natural breaks in related class
 - Avoid excessive and arbitrary shorthand notation. ```.btn``` is useful for button, but ```.s``` doesn't mean anything.
 - Keep classes as short and succinct as possible.
@@ -263,31 +290,4 @@ div.error {}
 /* Recommended: generic */
 .aux {}
 .alt {}
-```
-
-# Organization
-- Organize sections of code by component.
-- Develop a consistent commenting hierarchy.
-- Use consistent white space to your advantage when separating sections of code for scanning larger documents.
-- When using multiple CSS files, break them down by component instead of page. Pages can be rearranged and components moved.
-
-```CSS
-/*
- * Component section heading
- */
-
-.element { ... }
-
-
-/*
- * Component section heading
- *
- * Sometimes you need to include optional context for the entire component.
- * Do that up here if it's important enough.
- */
-
-.element { ... }
-
-/* Contextual sub-component or modifier */
-.element-heading { ... }
 ```
