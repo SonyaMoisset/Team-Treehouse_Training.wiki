@@ -4,7 +4,7 @@
 
 **Table of contents**
 - [Syntax](#syntax)
-- Formatting
+- [Formatting](#formatting)
 - Quotation Marks
 - Spacing
 - Reducing markup
