@@ -1,4 +1,4 @@
-# HTML code guide
+# HTML Code Guide
 
 > Every line of code should appear to be written by a single person, no matter the number of contributors.
 
@@ -31,6 +31,8 @@
 => Use HTML elements for what they are meant to be used for.            
 
 <center><strong><h3>Using HTML according to its purpose is important for accessibility, reuse, and code efficiency reasons.</h3></strong></center>
+
+------------------------
 
 ## Separation of Concerns
 Strictly keep structure (markup), presentation (styling), and behavior (scripting) apart, and try to keep the interaction between the three to an absolute minimum.   
