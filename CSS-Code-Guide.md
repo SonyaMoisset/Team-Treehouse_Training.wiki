@@ -1,4 +1,4 @@
-# CSS code guide
+# CSS Code Guide
 
 > Every line of code should appear to be written by a single person, no matter the number of contributors.
 
