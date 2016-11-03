@@ -13,7 +13,7 @@
 - [Language attribute](#language-attribute)
 - [Character encoding](#character-encoding)
 - [IE compatibility mode](#ie-compatibility-mode)
-- [CSS and JS includes](css-and-js-includes)
+- [CSS and JS includes](#css-and-js-includes)
 - [Attribute order](#attribute-order)
 - [Boolean attributes](#boolean-attributes)
 - [Multimedia fallback](#multimedia-fallback)
