@@ -5,21 +5,21 @@
 **Table of contents**
 - [Syntax](#syntax)
 - [Formatting](#formatting)
-- Quotation Marks
-- Spacing
-- Reducing markup
-- Linting/HTML Validity
-- HTML5 DOCTYPE
-- Language attribute
-- Character encoding
-- IE compatibility mode
-- CSS and JS includes
-- Attribute order
-- Boolean attributes
-- Multimedia Fallback
-- Forms
-- Comments
-- Action items
+- [Quotation marks](#quotation-marks)
+- [Spacing](#spacing)
+- [Reducing markup](#reducing-markup)
+- [HTML Validity](#html-validity)
+- [HTML5 doctype](#html5-doctype)
+- [Language attribute](#language-attribute)
+- [Character encoding](#character-encoding)
+- [IE compatibility mode](#ie-compatibility-mode)
+- [CSS and JS includes](css-and-js-includes)
+- [Attribute order](#attribute-order)
+- [Boolean attributes](#boolean-attributes)
+- [Multimedia fallback](#multimedia-fallback)
+- [Forms](#forms)
+- [Comments](#comments)
+- [Action items](#action-items)
 
 ------------------------
 
@@ -118,7 +118,7 @@ In general, it is encourages liberal spacing for improved human readability.
 - Separate attributes with a space.
 
 
-## Reducing markup
+## Reducing Markup
 Whenever possible, avoid superfluous parent elements when writing HTML.          
 Many times this require iteration and refactoring, but produces less HTML.
 
@@ -133,7 +133,7 @@ Many times this require iteration and refactoring, but produces less HTML.
 ```
 
 
-## Linting/ HTML Validity
+## HTML Validity
 Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).           
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and that ensures proper HTML usage.
 
