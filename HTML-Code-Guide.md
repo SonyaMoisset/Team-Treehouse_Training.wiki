@@ -81,7 +81,7 @@ Separating structure from presentation from behavior is important for maintenanc
 </html>
 ```
 
-## Formatting
+## Formatting [up](table-of-contents)
 - Use the minimal, versionless and lowercase doctype.
 - Define which language the page is written in.
 - Include ```html```, ```head```, and ```body``` tags.
