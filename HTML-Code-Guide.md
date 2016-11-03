@@ -26,11 +26,11 @@
 ------------------------
 
 # Purpose
-=> Strive to maintain HTML standards and semantics, but not at the expense of practicality.        
-=> Use the least amount of markup with the fewest intricacies whenever possible.           
-=> Use HTML elements for what they are meant to be used for.            
+- Strive to maintain HTML standards and semantics, but not at the expense of practicality.        
+- Use the least amount of markup with the fewest intricacies whenever possible.           
+- Use HTML elements for what they are meant to be used for.            
 
-<center><strong><h3>Using HTML according to its purpose is important for accessibility, reuse, and code efficiency reasons.</h3></strong></center>
+###<strong>Using HTML according to its purpose is important for accessibility, reuse, and code efficiency reasons.</strong>
 
 ------------------------
 
