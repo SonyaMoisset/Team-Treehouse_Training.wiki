@@ -38,7 +38,7 @@
 - Don't include a trailing slash in self-closing elements (HTML5 spec)
 - Don't omit optional closing tags
 
-```HTML5
+```html
 <html>
   <head>
     <title>worldremit</title>
