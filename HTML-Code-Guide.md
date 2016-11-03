@@ -64,7 +64,7 @@ Separating structure from presentation from behavior is important for maintenanc
 
 ------------------------
 
-## Syntax [top](#table-of-contents)
+## Syntax [^](#table-of-contents)
 - Use soft tabs with two spaces
 - Nested elements should be indented once (two spaces)
 - Don't include a trailing slash in self-closing elements (HTML5 spec)
@@ -81,7 +81,7 @@ Separating structure from presentation from behavior is important for maintenanc
 </html>
 ```
 
-## Formatting [top](#table-of-contents)
+## Formatting [^](#table-of-contents)
 - Use the minimal, versionless and lowercase doctype.
 - Define which language the page is written in.
 - Include ```html```, ```head```, and ```body``` tags.
@@ -102,7 +102,7 @@ Separating structure from presentation from behavior is important for maintenanc
 </ul>
 ```
 
-## Quotation Marks [top](#table-of-contents)
+## Quotation Marks [^](#table-of-contents)
 Use double ```("")``` rather than single quotation marks ```('')``` around attribute values.
 
 ```HTML
