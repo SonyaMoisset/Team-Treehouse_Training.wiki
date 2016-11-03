@@ -2,6 +2,8 @@
 
 > Every line of code should appear to be written by a single person, no matter the number of contributors.
 
+------------------------
+
 **Table of contents**
 - [Syntax](#syntax)
 - [Formatting](#formatting)
@@ -58,6 +60,7 @@ Separating structure from presentation from behavior is important for maintenanc
 <p>It’s awesome!</p>
 ```
 
+------------------------
 
 ## Syntax
 - Use soft tabs with two spaces
@@ -75,7 +78,6 @@ Separating structure from presentation from behavior is important for maintenanc
   </body>
 </html>
 ```
-
 
 ## Formatting
 - Use the minimal, versionless and lowercase doctype.
@@ -98,7 +100,6 @@ Separating structure from presentation from behavior is important for maintenanc
 </ul>
 ```
 
-
 ## Quotation Marks    
 Use double ```("")``` rather than single quotation marks ```('')``` around attribute values.
 
@@ -110,13 +111,11 @@ Use double ```("")``` rather than single quotation marks ```('')``` around attri
 <a class="maia-button maia-button-secondary">Sign in</a>
 ```
 
-
 ## Spacing
 In general, it is encourages liberal spacing for improved human readability.
 - Don't indent the direct children of ```html```, ```body```, ```script```, or ```style```. Indent everything else.
 - No whitespace at the end of line or on blank lines.
 - Separate attributes with a space.
-
 
 ## Reducing Markup
 Whenever possible, avoid superfluous parent elements when writing HTML.          
@@ -132,11 +131,9 @@ Many times this require iteration and refactoring, but produces less HTML.
 <img class="avatar" src="assets/img/img.png" alt="Jane Doe">
 ```
 
-
 ## HTML Validity
 Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).           
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and that ensures proper HTML usage.
-
 
 ## HTML5 doctype
 - Enforce standards mode and more consistent rendering in every browser possible
@@ -149,7 +146,6 @@ Using valid HTML is a measurable baseline quality attribute that contributes to 
 </html>
 ```
 
-
 ## Language attribute
 From the HTML5 spec:
 > Authors are encouraged to specify a lang attribute on the root html element, giving the document's language. This aids speech synthesis tools to determine what pronunciations to use, translation tools to determine what rules to use, and so forth.
@@ -160,7 +156,6 @@ From the HTML5 spec:
 </html>
 ```
 
-
 ## Character encoding
 Ensure proper rendering of the content by declaring an explicit character encoding.
 
@@ -170,7 +165,6 @@ Ensure proper rendering of the content by declaring an explicit character encodi
 </head>
 ```
 
-
 ## IE compatibility mode
 IE supports the use of a document compatibility ```<meta>``` tag to specify what version of IE the page should rendered as.     
 It's most useful to instruct IE to use the latest supported mode with **edge mode**.
@@ -178,7 +172,6 @@ It's most useful to instruct IE to use the latest supported mode with **edge mod
 ```HTML
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 ```
-
 
 ##  CSS and JS includes
 There is no need to specify a type when including CSS and JS files as ```text/css``` and ```text/javascript``` are their respective defaults (HTML5 spec)
@@ -204,7 +197,6 @@ HTML attributes should come in this particular order for easier reading of code
 Classes make for great reusable components, so they come first.         
 IDs are more specific and should be used sparingly.
 
-
 ## Boolean attributes
 A boolean attribute is one that needs no declared value.        
 XHTML required to declare a value, but HTML5 has no such requirement.
@@ -218,7 +210,6 @@ XHTML required to declare a value, but HTML5 has no such requirement.
   <option value="1" selected>1</option>
 </select>
 ```
-
 
 ## Multimedia Fallback
 For multimedia, offer alternative access.
@@ -234,7 +225,6 @@ Providing alternative contents is important for accessibility reasons
 <!-- Recommended -->
 <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
-
 
 ## Forms
 Always include a ```for``` attribute for ```label``` elements.
