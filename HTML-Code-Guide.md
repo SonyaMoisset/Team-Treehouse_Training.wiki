@@ -64,7 +64,7 @@ Separating structure from presentation from behavior is important for maintenanc
 
 ------------------------
 
-## Syntax
+## Syntax [top](#table-of-contents)
 - Use soft tabs with two spaces
 - Nested elements should be indented once (two spaces)
 - Don't include a trailing slash in self-closing elements (HTML5 spec)
@@ -81,7 +81,7 @@ Separating structure from presentation from behavior is important for maintenanc
 </html>
 ```
 
-## Formatting [up](#table-of-contents)
+## Formatting [top](#table-of-contents)
 - Use the minimal, versionless and lowercase doctype.
 - Define which language the page is written in.
 - Include ```html```, ```head```, and ```body``` tags.
@@ -102,7 +102,7 @@ Separating structure from presentation from behavior is important for maintenanc
 </ul>
 ```
 
-## Quotation Marks    
+## Quotation Marks [top](#table-of-contents)
 Use double ```("")``` rather than single quotation marks ```('')``` around attribute values.
 
 ```HTML
@@ -113,13 +113,13 @@ Use double ```("")``` rather than single quotation marks ```('')``` around attri
 <a class="maia-button maia-button-secondary">Sign in</a>
 ```
 
-## Spacing
+## Spacing [top](#table-of-contents)
 In general, it is encourages liberal spacing for improved human readability.
 - Don't indent the direct children of ```html```, ```body```, ```script```, or ```style```. Indent everything else.
 - No whitespace at the end of line or on blank lines.
 - Separate attributes with a space.
 
-## Reducing Markup
+## Reducing Markup [top](#table-of-contents)
 Whenever possible, avoid superfluous parent elements when writing HTML.          
 Many times this require iteration and refactoring, but produces less HTML.
 
@@ -133,11 +133,11 @@ Many times this require iteration and refactoring, but produces less HTML.
 <img class="avatar" src="assets/img/img.png" alt="Jane Doe">
 ```
 
-## HTML Validity
+## HTML Validity [top](#table-of-contents)
 Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).           
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and that ensures proper HTML usage.
 
-## HTML5 doctype
+## HTML5 doctype [top](#table-of-contents)
 - Enforce standards mode and more consistent rendering in every browser possible
 
 ```HTML
@@ -148,7 +148,7 @@ Using valid HTML is a measurable baseline quality attribute that contributes to 
 </html>
 ```
 
-## Language attribute
+## Language attribute [top](#table-of-contents)
 From the HTML5 spec:
 > Authors are encouraged to specify a lang attribute on the root html element, giving the document's language. This aids speech synthesis tools to determine what pronunciations to use, translation tools to determine what rules to use, and so forth.
 
@@ -158,7 +158,7 @@ From the HTML5 spec:
 </html>
 ```
 
-## Character encoding
+## Character encoding [top](#table-of-contents)
 Ensure proper rendering of the content by declaring an explicit character encoding.
 
 ```HTML
@@ -167,7 +167,7 @@ Ensure proper rendering of the content by declaring an explicit character encodi
 </head>
 ```
 
-## IE compatibility mode
+## IE compatibility mode [top](#table-of-contents)
 IE supports the use of a document compatibility ```<meta>``` tag to specify what version of IE the page should rendered as.     
 It's most useful to instruct IE to use the latest supported mode with **edge mode**.
 
@@ -175,7 +175,7 @@ It's most useful to instruct IE to use the latest supported mode with **edge mod
 <meta http-equiv="X-UA-Compatible" content="IE=Edge">
 ```
 
-##  CSS and JS includes
+##  CSS and JS includes [top](#table-of-contents)
 There is no need to specify a type when including CSS and JS files as ```text/css``` and ```text/javascript``` are their respective defaults (HTML5 spec)
 
 ```HTML
@@ -187,7 +187,7 @@ There is no need to specify a type when including CSS and JS files as ```text/cs
 <link rel="stylesheet" href="//www.google.com/css/maia.css">
 ```
 
-## Attribute order
+## Attribute order [top](#table-of-contents)
 HTML attributes should come in this particular order for easier reading of code
 - ```class```
 - ```id```, ```name```
@@ -199,7 +199,7 @@ HTML attributes should come in this particular order for easier reading of code
 Classes make for great reusable components, so they come first.         
 IDs are more specific and should be used sparingly.
 
-## Boolean attributes
+## Boolean attributes [top](#table-of-contents)
 A boolean attribute is one that needs no declared value.        
 XHTML required to declare a value, but HTML5 has no such requirement.
 
@@ -213,7 +213,7 @@ XHTML required to declare a value, but HTML5 has no such requirement.
 </select>
 ```
 
-## Multimedia Fallback
+## Multimedia Fallback [top](#table-of-contents)
 For multimedia, offer alternative access.
 - For images, use meaningful alternative text (alt)
 - For video and audio use transcripts and captions, if available
@@ -228,7 +228,7 @@ Providing alternative contents is important for accessibility reasons
 <img src="spreadsheet.png" alt="Spreadsheet screenshot.">
 ```
 
-## Forms
+## Forms [top](#table-of-contents)
 Always include a ```for``` attribute for ```label``` elements.
 
 ```HTML
@@ -251,7 +251,7 @@ Don't use the ```placeholder``` attribute for labeling; always use a ```label```
 <input id="name" type="text" placeholder="Jane Doe">
 ```
 
-## Comments        
+## Comments [top](#table-of-contents)        
 - Use comments to explain code: What does it cover, what purpose does it serve, why is respective solution used or preferred?         
 - Comments are always preceded by a blank line.                     
 
@@ -264,7 +264,7 @@ If your comment takes up multiple lines, please do this.
 -->
 ```
 
-## Action items
+## Action items [top](#table-of-contents)
 Mark todos and action items with ```TODO```.              
 
 ```HTML
