@@ -3,7 +3,7 @@
 > Every line of code should appear to be written by a single person, no matter the number of contributors.
 
 **Table of contents**
-- Syntax
+- [Syntax](#syntax)
 - Formatting
 - Quotation Marks
 - Spacing
@@ -38,7 +38,7 @@
 - Don't include a trailing slash in self-closing elements (HTML5 spec)
 - Don't omit optional closing tags
 
-```html
+```HTML
 <html>
   <head>
     <title>worldremit</title>
@@ -64,7 +64,7 @@
 - Optional attributes must be omitted, for file size optimization and scannability purposes.
 - Always include an ```alt``` attribute for images
 
-```HTML5
+```HTML
 <blockquote>
   <p><em>Space</em>, the final frontier.</p>
 </blockquote>
@@ -92,7 +92,7 @@
 When quoting attributes values, use double quotation marks.     
 Use double ```("")``` rather than single quotation marks ```('')``` around attribute values.
 
-```HTML5
+```HTML
 <!-- Not recommended -->
 <a class='maia-button maia-button-secondary'>Sign in</a>
 
@@ -108,7 +108,7 @@ In general, it is encourages liberal spacing for improved human readability.
 - No whitespace at the end of line or on blank lines.
 - Separate attributes with a space.
 
-```HTML5
+```HTML
 <!doctype html>
 <html lang="en">
 <head>
@@ -144,7 +144,7 @@ In general, it is encourages liberal spacing for improved human readability.
 Whenever possible, avoid superfluous parent elements when writing HTML.          
 Many times this require iteration and refactoring, but produces less HTML.
 
-```HTML5
+```HTML
 <!-- Bad HTML -->
 <span class="avatar">
     <img src="assets/img/img.png" alt="Jane Doe">
@@ -164,7 +164,7 @@ Using valid HTML is a measurable baseline quality attribute that contributes to 
 ## HTML5 doctype
 - Enforce standards mode and more consistent rendering in every browser possible
 
-```HTML5
+```HTML
 <!doctype html>
 <html>
   <head>
@@ -177,7 +177,7 @@ Using valid HTML is a measurable baseline quality attribute that contributes to 
 From the HTML5 spec:
 > Authors are encouraged to specify a lang attribute on the root html element, giving the document's language. This aids speech synthesis tools to determine what pronunciations to use, translation tools to determine what rules to use, and so forth.
 
-```HTML5
+```HTML
 <html lang="en-us">
   <!-- ... -->
 </html>
@@ -187,7 +187,7 @@ From the HTML5 spec:
 ## Character encoding
 Ensure proper rendering of the content by declaring an explicit character encoding.
 
-```HTML5
+```HTML
 <head>
   <meta charset="UTF-8">
 </head>
@@ -202,7 +202,7 @@ It's most useful to instruct IE to use the latest supported mode with **edge mod
 ##  CSS and JS includes
 There is no need to specify a type when including CSS and JS files as ```text/css``` and ```text/javascript``` are their respective defaults (HTML5 spec)
 
-```HTML5
+```HTML
 <!-- Not recommended -->
 <link rel="stylesheet" href="//www.google.com/css/maia.css"
   type="text/css">
@@ -228,7 +228,7 @@ Ids are more specific and should be used sparingly. so they come second.
 A boolean attribute is one that needs no declared value.        
 XHTML required to declare a value, but HTML5 has no such requirement.
 
-```HTML5
+```HTML
 <input type="text" disabled>
 
 <input type="checkbox" value="1" checked>
@@ -244,7 +244,7 @@ For multimedia, such as images, videos, animated objects via canvas, make sure t
 
 Providing alternative contents is important for accessibility reasons: A blind user has few cues to tell what an image is about without ```@alt```, and other users may have no way of understanding what video or audio contents are about either.
 
-```HTML5
+```HTML
 <!-- Not recommended -->
 <img src="spreadsheet.png">
 <!-- Recommended -->
@@ -255,7 +255,7 @@ Providing alternative contents is important for accessibility reasons: A blind u
 ## Forms
 Always include a ```for``` attribute for ```label``` elements. This is more robust than implicit labeling across browsers and assistive technologies.
 
-```HTML5
+```HTML
 <!-- Bad Example -->
 <label><input type="radio" name="input" value="first"> First</label>
 
@@ -266,7 +266,7 @@ Always include a ```for``` attribute for ```label``` elements. This is more robu
 
 Don't use the ```placeholder``` attribute for labeling; always use a ```label``` element.
 
-```HTML5
+```HTML
 <!-- Bad Example -->
 <input type="text" id="name" placeholder="Enter your name">
 
@@ -284,7 +284,7 @@ There must be a single space between the comment token and the comment text.
 
 When comments take up multiple lines, break line after ```<!--```, write the comment in multiple lines and then close the comment in a next line with ```-->```.
 
-```HTML5
+```HTML
 <!-- Good single line comment -->
 
 <!--
@@ -297,7 +297,7 @@ If your comment takes up multiple lines, please do this.
 Mark todos and action items with ```TODO```.              
 Highlight todos by using the keyword ```TODO``` only, not other common formats like ```@@```.
 
-```HTML5
+```HTML
 <!-- TODO: remove optional tags -->
 <ul>
   <li>Apples</li>
@@ -310,7 +310,7 @@ Highlight todos by using the keyword ```TODO``` only, not other common formats l
 Omit the protocol portion (```http:, https:```) from URLs pointing to images and other media files, style sheets, and scripts unless the respective files are not available over both protocols.                
 Omitting the protocol—which makes the URL relative—prevents mixed content issues and results in minor file size savings.
 
-```HTML5
+```HTML
 <!-- Not recommended -->
 <script src="https://www.google.com/js/gweb/analytics/autotrack.js"></script>
 <!-- Recommended -->
@@ -327,7 +327,7 @@ In addition, keep the contact area as small as possible by linking as few style 
 
 Separating structure from presentation from behavior is important for maintenance reasons. It is always more expensive to change HTML documents and templates than it is to update style sheets and scripts.
 
-```HTML5
+```HTML
 <!-- Not recommended -->
 <!DOCTYPE html>
 <title>HTML sucks</title>
