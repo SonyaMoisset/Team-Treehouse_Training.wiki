@@ -65,9 +65,9 @@ Separating structure from presentation from behavior is important for maintenanc
 ------------------------
 
 ## Syntax [top](#table-of-contents)
-- Use soft tabs with four spaces
-- Nested elements should be indented once (two spaces)
-- Don't include a trailing slash in self-closing elements (HTML5 spec)
+- Use soft tabs with four spaces.
+- Nested elements should be indented once.
+- Don't include a trailing slash in self-closing elements (HTML5 spec).
 
 ```HTML
 <html>
@@ -87,7 +87,6 @@ Separating structure from presentation from behavior is important for maintenanc
 - Include ```html```, ```head```, and ```body``` tags.
 - Use a new line for every block, list, or table element, and indent every such child element.
 - Independent of the styling of an element, put every block, list, or table element on a new line.
-- Define the character encoding. Most pages should use utf-8. The encoding should be defined as early as possible and must be in the first 1024 bytes of the document.
 - Use lowercase names for elements and attributes.
 
 ```HTML
@@ -114,13 +113,15 @@ Use double ```("")``` rather than single quotation marks ```('')``` around attri
 ```
 
 ## Spacing [top](#table-of-contents)
-In general, it is encourages liberal spacing for improved human readability.
-- Don't indent the direct children of ```html```, ```body```, ```script```, or ```style```. Indent everything else.
-- No whitespace at the end of line or on blank lines.
-- Separate attributes with a space.
+In general, liberal spacing is encouraged for improved human readability.
+
+No whitespace at the end of line or on blank lines.
+
+Separate attributes with a space.
 
 ## Reducing Markup [top](#table-of-contents)
-Whenever possible, avoid superfluous parent elements when writing HTML.          
+Whenever possible, avoid superfluous parent elements when writing HTML.
+
 Many times this require iteration and refactoring, but produces less HTML.
 
 ```HTML
@@ -134,11 +135,12 @@ Many times this require iteration and refactoring, but produces less HTML.
 ```
 
 ## HTML Validity [top](#table-of-contents)
-Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).           
+Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).
+
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and that ensures proper HTML usage.
 
 ## HTML5 doctype [top](#table-of-contents)
-- Enforce standards mode and more consistent rendering in every browser possible
+- Enforce standards mode and more consistent rendering in every browser possible.
 
 ```HTML
 <!doctype html>
@@ -161,6 +163,8 @@ From the HTML5 spec:
 ## Character encoding [top](#table-of-contents)
 Ensure proper rendering of the content by declaring an explicit character encoding.
 
+Most pages should use utf-8. The encoding should be defined as early as possible and must be in the first 1024 bytes of the document.
+
 ```HTML
 <head>
   <meta charset="UTF-8">
@@ -168,7 +172,8 @@ Ensure proper rendering of the content by declaring an explicit character encodi
 ```
 
 ## IE compatibility mode [top](#table-of-contents)
-IE supports the use of a document compatibility ```<meta>``` tag to specify what version of IE the page should rendered as.     
+IE supports the use of a document compatibility ```<meta>``` tag to specify what version of IE the page should rendered as.
+
 It's most useful to instruct IE to use the latest supported mode with **edge mode**.
 
 ```HTML
@@ -188,7 +193,7 @@ There is no need to specify a type when including CSS and JS files as ```text/cs
 ```
 
 ## Attribute order [top](#table-of-contents)
-HTML attributes should come in this particular order for easier reading of code
+HTML attributes should come in this particular order for easier reading of code:
 - ```class```
 - ```id```, ```name```
 - ```data-*```
@@ -196,11 +201,9 @@ HTML attributes should come in this particular order for easier reading of code
 - ```title```, ```alt```
 - ```role```, ```aria-*```
 
-Classes make for great reusable components, so they come first.         
-IDs are more specific and should be used sparingly.
-
 ## Boolean attributes [top](#table-of-contents)
-A boolean attribute is one that needs no declared value.        
+A boolean attribute is one that needs no declared value.
+
 XHTML required to declare a value, but HTML5 has no such requirement.
 
 ```HTML
@@ -225,7 +228,7 @@ Providing alternative contents is important for accessibility reasons
 <img src="spreadsheet.png">
 
 <!-- Recommended -->
-<img src="spreadsheet.png" alt="Spreadsheet screenshot.">
+<img src="spreadsheet.png" alt="A picture of a cat lying on its back">
 ```
 
 ## Forms [top](#table-of-contents)
@@ -248,12 +251,13 @@ Don't use the ```placeholder``` attribute for labeling; always use a ```label```
 
 <!-- Recommended -->
 <label for="name">Name</label>
-<input id="name" type="text" placeholder="Jane Doe">
+<input id="name" type="text" placeholder="Enter your name">
 ```
 
 ## Comments [top](#table-of-contents)        
-- Use comments to explain code: What does it cover, what purpose does it serve, why is respective solution used or preferred?         
-- Comments are always preceded by a blank line.                     
+Use comments to explain code: What does it cover, what purpose does it serve, why is respective solution used or preferred?
+
+Comments are always preceded by a blank line.                     
 
 ```HTML
 <!-- Good single line comment -->
@@ -265,7 +269,9 @@ If your comment takes up multiple lines, please do this.
 ```
 
 ## Action items [top](#table-of-contents)
-Mark todos and action items with ```TODO```.              
+Mark todos and action items with ```TODO```.
+
+Always report todos in TeamCity.   
 
 ```HTML
 <!-- TODO: remove optional tags -->
