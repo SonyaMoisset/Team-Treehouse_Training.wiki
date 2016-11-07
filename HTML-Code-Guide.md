@@ -133,11 +133,11 @@ Many times this require iteration and refactoring, but produces less HTML.
 ```HTML
 <!-- Not recommended -->
 <span class="avatar">
-    <img src="assets/img/img.png" alt="Jane Doe">
+    <img src="assets/img/img.png" alt="A picture of Jane Doe">
 </span>
 
 <!-- Recommended-->
-<img class="avatar" src="assets/img/img.png" alt="Jane Doe">
+<img class="avatar" src="assets/img/img.png" alt="A picture of Jane Doe">
 ```
 
 ------------------------
@@ -146,6 +146,8 @@ Many times this require iteration and refactoring, but produces less HTML.
 Use a linter to detect errors and potential problems, such as the [W3C HTML validator](https://validator.w3.org/nu/).
 
 Using valid HTML is a measurable baseline quality attribute that contributes to learning about technical requirements and constraints, and that ensures proper HTML usage.
+
+------------------------
 
 ## HTML5 doctype [top](#table-of-contents)
 - Enforce standards mode and more consistent rendering in every browser possible.
@@ -281,7 +283,7 @@ Don't use the ```placeholder``` attribute for labeling; always use a ```label```
 ------------------------
 
 ## Comments [top](#table-of-contents)        
-Use comments to explain code: What does it cover, what purpose does it serve, why is respective solution used or preferred?
+Use comments to explain code: what does it cover, what purpose does it serve, why is respective solution used or preferred?
 
 Comments are always preceded by a blank line.                     
 
