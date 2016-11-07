@@ -25,7 +25,7 @@
 ------------------------
 
 # Syntax [top](#table-of-contents)
-- Use soft tabs with two spaces
+- Use soft tabs with four spaces.
 - Include one space before the opening brace of declaration blocks for legibility.
 - Place closing braces of declaration blocks on a new line.
 - Include one space after ```:``` for each declaration.
@@ -34,8 +34,6 @@
 - Put a blank line between rules.
 - Use single quotation marks for attribute selectors and property values.
 - Comma-separated property values should include a space after each comma (e.g., ```box-shadow```).
-- Don't include spaces after commas within ```rgb()```, ```rgba()```, ```hsl()```, ```hsla()```, or ```rect()``` values.
-- Don't prefix property values or color parameters with a leading zero (e.g., ```.5``` instead of ```0.5``` and ```-.5px``` instead of ```-0.5px```).
 - Lowercase all hex values, e.g., ```#fff```.
 - Use shorthand hex values where available, e.g., ```#fff``` instead of ```#ffffff```
 - Avoid specifying units for zero values, e.g., ```margin: 0;``` instead of ```margin: 0px;```
@@ -55,10 +53,12 @@
 .selector[type="text"] {
   padding: 15px;
   margin-bottom: 15px;
-  background-color: rgba(0,0,0,.5);
+  background-color: rgba(0, 0, 0, 0.5);
   box-shadow: 0 1px 2px #ccc, inset 0 1px 0 #fff;
 }
 ```
+
+------------------------
 
 # Organization [top](#table-of-contents)
 - Organize sections of code by component.
@@ -87,16 +87,22 @@
 .element-heading { ... }
 ```
 
+------------------------
+
 # Editor Preferences [top](#table-of-contents)
 - Use soft-tabes set to two spaces.
 - Trim trailing white space on save.
 - Set encoding to UTF-8.
 - Add new line at end of files.
 
+------------------------
+
 # CSS Validity [top](#table-of-contents)
 Use a linter or tools such as the [W3C CSS validator](https://jigsaw.w3.org/css-validator/) to test.
 
 Using valid CSS is a measurable baseline quality attribute that allows to spot CSS code that may not have any effect and can be removed, and that ensures proper CSS usage.
+
+------------------------
 
 # Declaration Order [top](#table-of-contents)
 Related property should be grouped together following the order:
@@ -143,6 +149,8 @@ Everything else takes place inside the component or without impacting the previo
 }
 ```
 
+------------------------
+
 # Media Query Placement [top](#table-of-contents)
 Place media queries as close to their relevant rule sets whenever possible.
 
@@ -159,6 +167,8 @@ Don't bundle them all in a separate stylesheet or at the end of the document.
   .element-selected { ... }
 }
 ```
+
+------------------------
 
 # Single Declarations [top](#table-of-contents)
 In instances where a rule set includes only one declaration, consider removing line breaks for readability and faster editing.
@@ -185,6 +195,8 @@ The key factor here is error detection. With a single declaration, there's no mi
 .icon-home      { background-position: 0 -20px; }
 .icon-account   { background-position: 0 -40px; }
 ```
+
+------------------------
 
 # Shorthand Notation [top](#table-of-contents)
 Use shorthand properties where possible. Common shorthand properties include:
@@ -218,6 +230,8 @@ Using shorthand properties is useful for code efficiency and understandability.
 }
 ```
 
+------------------------
+
 # Comments [top](#table-of-contents)
 Code is written and maintained by people. Ensure the code is descriptive, well commented, and approachable by others.
 
@@ -238,6 +252,8 @@ Be sure to write in complete sentences for larger comments and succinct phrases 
   ...
 }
 ```
+
+------------------------
 
 # Selectors [top](#table-of-contents)
 - Use classes over generic element tag for optimum rendering performance.
@@ -266,6 +282,8 @@ div.error {}
 #example {}
 .error {}
 ```
+
+------------------------
 
 # ID and Class Naming [top](#table-of-contents)
 - Keep classes lowercase and use dashes as they are natural breaks in related class
