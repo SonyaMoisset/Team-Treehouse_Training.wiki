@@ -123,6 +123,8 @@ No whitespace at the end of line or on blank lines.
 
 Separate attributes with a space.
 
+------------------------
+
 ## Reducing Markup [top](#table-of-contents)
 Whenever possible, avoid superfluous parent elements when writing HTML.
 
